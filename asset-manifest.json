@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/flappy-bird-game/static/css/main.b6b0a532.css",
+    "main.js": "/flappy-bird-game/static/js/main.3448f329.js",
+    "index.html": "/flappy-bird-game/index.html",
+    "main.b6b0a532.css.map": "/flappy-bird-game/static/css/main.b6b0a532.css.map",
+    "main.3448f329.js.map": "/flappy-bird-game/static/js/main.3448f329.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6b0a532.css",
+    "static/js/main.3448f329.js"
+  ]
+}
